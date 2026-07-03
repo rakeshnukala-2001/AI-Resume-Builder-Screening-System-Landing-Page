@@ -1,0 +1,200 @@
+/* ==========================================
+   Resume Builder Section
+========================================== */
+
+.resume-builder {
+  background: var(--white);
+}
+
+.resume-builder-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 70px;
+}
+
+/* ==========================================
+   Image
+========================================== */
+
+.resume-builder-image {
+  display: flex;
+  justify-content: center;
+}
+
+.resume-builder-image img {
+  width: 100%;
+  max-width: 520px;
+  animation: floatImage 4s ease-in-out infinite;
+  transition: var(--transition);
+}
+
+.resume-builder-image img:hover {
+  transform: scale(1.04);
+}
+
+/* ==========================================
+   Content
+========================================== */
+
+.resume-builder-content h2 {
+  font-size: 2.4rem;
+  color: var(--text-dark);
+  margin: 18px 0;
+  line-height: 1.3;
+}
+
+.resume-builder-content p {
+  color: var(--text-light);
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+/* ==========================================
+   Tag
+========================================== */
+
+.builder-tag {
+  display: inline-block;
+  background: #dbeafe;
+  color: var(--primary-color);
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ==========================================
+   Feature List
+========================================== */
+
+.builder-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 35px;
+}
+
+.builder-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 16px;
+  color: var(--text-dark);
+  transition: var(--transition);
+}
+
+.builder-item svg {
+  color: var(--success);
+  font-size: 20px;
+}
+
+.builder-item:hover {
+  transform: translateX(8px);
+}
+
+/* ==========================================
+   Button
+========================================== */
+
+.builder-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 30px;
+  background: var(--primary-color);
+  color: var(--white);
+  border-radius: 40px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.builder-btn:hover {
+  background: var(--primary-hover);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(37, 99, 235, 0.25);
+}
+
+/* ==========================================
+   Animation
+========================================== */
+
+@keyframes floatImage {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================
+   Tablet
+========================================== */
+
+@media (max-width: 992px) {
+  .resume-builder-container {
+    grid-template-columns: 1fr;
+    gap: 50px;
+    text-align: center;
+  }
+
+  .builder-item {
+    justify-content: center;
+  }
+
+  .resume-builder-content h2 {
+    font-size: 2rem;
+  }
+}
+
+/* ==========================================
+   Mobile
+========================================== */
+
+@media (max-width: 768px) {
+  .resume-builder-content h2 {
+    font-size: 1.8rem;
+  }
+
+  .resume-builder-content p {
+    font-size: 15px;
+  }
+
+  .builder-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .resume-builder-image img {
+    max-width: 380px;
+  }
+}
+
+/* ==========================================
+   Small Mobile
+========================================== */
+
+@media (max-width: 480px) {
+  .resume-builder-content h2 {
+    font-size: 1.5rem;
+  }
+
+  .builder-item {
+    font-size: 15px;
+  }
+
+  .resume-builder-image img {
+    max-width: 300px;
+  }
+
+  .builder-btn {
+    padding: 14px 20px;
+  }
+}

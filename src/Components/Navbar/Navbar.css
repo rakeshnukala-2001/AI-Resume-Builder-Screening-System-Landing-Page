@@ -1,0 +1,202 @@
+/* ==========================================
+   Navbar
+========================================== */
+
+.navbar {
+  width: 100%;
+  background: var(--white);
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.06);
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+}
+
+/* ==========================================
+   Logo
+========================================== */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.logo img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+/* ==========================================
+   Navigation Menu
+========================================== */
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-menu a {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-dark);
+  transition: var(--transition);
+  position: relative;
+}
+
+.nav-menu a:hover {
+  color: var(--primary-color);
+}
+
+/* Underline Animation */
+
+.nav-menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: var(--primary-color);
+  transition: var(--transition);
+}
+
+.nav-menu a:hover::after {
+  width: 100%;
+}
+
+/* ==========================================
+   Get Started Button
+========================================== */
+
+.nav-btn {
+  padding: 12px 24px;
+  background: var(--primary-color);
+  color: var(--white);
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.nav-btn:hover {
+  background: var(--primary-hover);
+  transform: translateY(-2px);
+}
+
+/* ==========================================
+   Mobile Menu Icon
+========================================== */
+
+.menu-icon {
+  display: none;
+  font-size: 26px;
+  color: var(--primary-color);
+  cursor: pointer;
+}
+
+/* ==========================================
+   Tablet
+========================================== */
+
+@media (max-width: 992px) {
+  .nav-menu {
+    position: fixed;
+
+    top: 80px;
+
+    right: -100%;
+
+    width: 280px;
+
+    height: calc(100vh - 80px);
+
+    background: var(--white);
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: flex-start;
+
+    align-items: center;
+
+    padding: 40px 20px;
+
+    gap: 25px;
+
+    transition: 0.35s ease;
+
+    box-shadow: -5px 0 20px rgba(0, 0, 0, 0.08);
+  }
+
+  .nav-menu.active {
+    right: 0;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-btn {
+    width: 100%;
+  }
+}
+
+/* ==========================================
+   Mobile
+========================================== */
+
+@media (max-width: 768px) {
+  .navbar-container {
+    height: 70px;
+  }
+
+  .logo {
+    font-size: 1.05rem;
+  }
+
+  .logo img {
+    width: 38px;
+
+    height: 38px;
+  }
+
+  .nav-menu {
+    top: 70px;
+
+    height: calc(100vh - 70px);
+
+    width: 100%;
+  }
+}
+
+/* ==========================================
+   Small Mobile
+========================================== */
+
+@media (max-width: 480px) {
+  .logo span {
+    font-size: 16px;
+  }
+
+  .nav-menu {
+    padding: 30px 15px;
+  }
+
+  .nav-btn {
+    padding: 12px;
+  }
+}

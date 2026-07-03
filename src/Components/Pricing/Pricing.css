@@ -1,0 +1,196 @@
+/* ==========================================
+   Pricing Section
+========================================== */
+
+.pricing {
+  background: var(--white);
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 50px;
+}
+
+/* ==========================================
+   Pricing Card
+========================================== */
+
+.pricing-card {
+  background: var(--white);
+  border-radius: 20px;
+  padding: 40px 30px;
+  text-align: center;
+  box-shadow: var(--shadow);
+  position: relative;
+  transition: var(--transition);
+  border: 2px solid transparent;
+}
+
+.pricing-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--primary-color);
+}
+
+/* ==========================================
+   Featured Card
+========================================== */
+
+.pricing-card.active {
+  border: 2px solid var(--primary-color);
+  transform: scale(1.05);
+}
+
+.pricing-card.active:hover {
+  transform: scale(1.05) translateY(-10px);
+}
+
+/* ==========================================
+   Popular Badge
+========================================== */
+
+.popular-badge {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--primary-color);
+  color: var(--white);
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* ==========================================
+   Plan Title
+========================================== */
+
+.pricing-card h3 {
+  font-size: 1.5rem;
+  color: var(--text-dark);
+  margin-bottom: 15px;
+}
+
+/* ==========================================
+   Price
+========================================== */
+
+.pricing-card h2 {
+  color: var(--primary-color);
+  font-size: 2.3rem;
+  margin-bottom: 30px;
+}
+
+/* ==========================================
+   Features
+========================================== */
+
+.pricing-features {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 35px;
+}
+
+.pricing-feature {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+}
+
+.pricing-feature svg {
+  color: var(--success);
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.pricing-feature span {
+  color: var(--text-light);
+  line-height: 1.5;
+}
+
+/* ==========================================
+   Button
+========================================== */
+
+.pricing-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 40px;
+  background: var(--primary-color);
+  color: var(--white);
+  font-size: 15px;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.pricing-btn:hover {
+  background: var(--primary-hover);
+  transform: translateY(-2px);
+}
+
+/* ==========================================
+   Tablet
+========================================== */
+
+@media (max-width: 992px) {
+  .pricing-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pricing-card.active {
+    transform: none;
+  }
+
+  .pricing-card.active:hover {
+    transform: translateY(-10px);
+  }
+}
+
+/* ==========================================
+   Mobile
+========================================== */
+
+@media (max-width: 768px) {
+  .pricing-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pricing-card {
+    padding: 35px 25px;
+  }
+
+  .pricing-card h2 {
+    font-size: 2rem;
+  }
+}
+
+/* ==========================================
+   Small Mobile
+========================================== */
+
+@media (max-width: 480px) {
+  .pricing-card {
+    padding: 30px 20px;
+  }
+
+  .pricing-card h3 {
+    font-size: 1.3rem;
+  }
+
+  .pricing-card h2 {
+    font-size: 1.8rem;
+  }
+
+  .pricing-feature {
+    font-size: 14px;
+  }
+
+  .popular-badge {
+    font-size: 12px;
+    padding: 7px 16px;
+  }
+}

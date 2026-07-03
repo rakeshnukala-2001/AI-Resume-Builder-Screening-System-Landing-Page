@@ -1,0 +1,122 @@
+/* ==========================================
+   Benefits Section
+========================================== */
+
+.benefits {
+  background: var(--white);
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 50px;
+}
+
+/* ==========================================
+   Benefit Card
+========================================== */
+
+.benefit-card {
+  background: var(--white);
+  padding: 35px 25px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: var(--shadow);
+  border: 1px solid transparent;
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.benefit-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--primary-color);
+}
+
+/* ==========================================
+   Benefit Icon
+========================================== */
+
+.benefit-icon {
+  width: 75px;
+  height: 75px;
+  margin: 0 auto 25px;
+  border-radius: 50%;
+  background: #dbeafe;
+  color: var(--primary-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  transition: var(--transition);
+}
+
+.benefit-card:hover .benefit-icon {
+  background: var(--primary-color);
+  color: var(--white);
+  transform: rotate(10deg) scale(1.08);
+}
+
+/* ==========================================
+   Title
+========================================== */
+
+.benefit-card h3 {
+  font-size: 1.3rem;
+  color: var(--text-dark);
+  margin-bottom: 15px;
+}
+
+/* ==========================================
+   Description
+========================================== */
+
+.benefit-card p {
+  color: var(--text-light);
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   Tablet
+========================================== */
+
+@media (max-width: 992px) {
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ==========================================
+   Mobile
+========================================== */
+
+@media (max-width: 768px) {
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .benefit-card {
+    padding: 30px 20px;
+  }
+
+  .benefit-icon {
+    width: 65px;
+    height: 65px;
+    font-size: 26px;
+  }
+}
+
+/* ==========================================
+   Small Mobile
+========================================== */
+
+@media (max-width: 480px) {
+  .benefit-card h3 {
+    font-size: 1.15rem;
+  }
+
+  .benefit-card p {
+    font-size: 0.9rem;
+  }
+}

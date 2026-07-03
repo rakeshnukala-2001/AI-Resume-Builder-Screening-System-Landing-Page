@@ -1,0 +1,140 @@
+/* ==========================================
+   Testimonials Section
+========================================== */
+
+.testimonials {
+  background: #f8fbff;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 50px;
+}
+
+/* ==========================================
+   Testimonial Card
+========================================== */
+
+.testimonial-card {
+  background: var(--white);
+  padding: 35px 30px;
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  position: relative;
+  cursor: pointer;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-10px);
+}
+
+/* ==========================================
+   Quote Icon
+========================================== */
+
+.quote-icon {
+  font-size: 32px;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+/* ==========================================
+   Review
+========================================== */
+
+.review {
+  color: var(--text-light);
+  line-height: 1.8;
+  margin-bottom: 25px;
+  min-height: 130px;
+}
+
+/* ==========================================
+   Rating
+========================================== */
+
+.rating {
+  display: flex;
+  gap: 5px;
+  color: #fbbf24;
+  margin-bottom: 25px;
+}
+
+/* ==========================================
+   User Info
+========================================== */
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.user-info img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--primary-color);
+}
+
+.user-info h4 {
+  color: var(--text-dark);
+  margin-bottom: 4px;
+}
+
+.user-info span {
+  color: var(--text-light);
+  font-size: 14px;
+}
+
+/* ==========================================
+   Tablet
+========================================== */
+
+@media (max-width: 992px) {
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ==========================================
+   Mobile
+========================================== */
+
+@media (max-width: 768px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonial-card {
+    padding: 30px 20px;
+  }
+
+  .review {
+    min-height: auto;
+  }
+}
+
+/* ==========================================
+   Small Mobile
+========================================== */
+
+@media (max-width: 480px) {
+  .user-info {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .rating {
+    justify-content: center;
+  }
+
+  .quote-icon {
+    display: block;
+    text-align: center;
+  }
+}
